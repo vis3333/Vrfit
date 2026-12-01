@@ -1,0 +1,6 @@
+{
+  "name": "VRfit",
+  "description": "Offline-first strength training and workout logger with interactive anatomy muscle map, multi-mode timers, 5 live themes, progress analytics, and Health Connect sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
